@@ -4,15 +4,15 @@ W dniu 12 października 2026 r. o godz. 18:00 przy ulicy Ofiar Grudnia 1970 r. 1
 
 W zebraniu udział wzięli:
 
-- @Milena
-- @PawelZ
-- @Oskarr
-- @Gutek
-- @Kretu
-- @woroh
-- @Urbanski
-- @Kacper
-- @Krzysiek
+- @milenathewarrior
+- @topaweu
+- @rrakso
+- @gu_tek
+- @.kretu
+- @kubek344
+- @urbanski_
+- @baniakac
+- @kriskir2000
 - @pawelabrams, Paweł Abramowicz, jako przewodniczący i protokolant.
 
 Przewodniczący stwierdził, że zebranie zostało zwołane prawidłowo i jest zdolne do podejmowania uchwał.
