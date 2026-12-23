@@ -143,14 +143,15 @@ Członkowie zwyczajni mają obowiązek:
 ### § 17
 
 1. Członkostwo w Stowarzyszeniu ustaje na skutek:
-   1. dobrowolnej rezygnacji pisemnej z przynależności do Stowarzyszenia złożonej na ręce Zarządu;
+   1. dobrowolnej rezygnacji pisemnej lub złożonej w formie dokumentowej (np. drogą elektroniczną) na ręce Zarządu;
    2. śmierci członka lub utraty osobowości prawnej przez członka wspierającego;
    3. utraty pełnej zdolności do czynności prawnych lub praw publicznych na mocy prawomocnego wyroku sądu;
    4. wykluczenia przez Zarząd:
       - z powodu nieusprawiedliwionego zalegania z opłatą składek członkowskich przez pół roku,
-      - z powodu rażącego naruszenia zasad statutowych, nieprzestrzegania postanowień i uchwał władz Stowarzyszenia,
-      - ze względu na brak przejawów aktywnej działalności na rzecz Stowarzyszenia przez pół roku.
-2. Od uchwały Zarządu w sprawie pozbawienia członkostwa w Stowarzyszeniu przysługuje odwołanie do Walnego Zebrania Członków w terminie 14 dni od daty doręczenia stosownej uchwały. Odwołanie jest rozpatrywane na najbliższym Walnym Zebraniu Członków. Uchwała Walnego Zebrania jest ostateczna.
+      - z powodu rażącego naruszenia zasad statutowych, nieprzestrzegania postanowień i uchwał władz Stowarzyszenia.
+2. Członek zwyczajny, który pomimo prawidłowego powiadomienia nie wziął udziału (osobiście, zdalnie lub poprzez oddanie głosu w trybie obiegowym) w dwóch kolejno po sobie następujących głosowaniach Walnego Zebrania Członków, uzyskuje status członka zwyczajnego nieaktywnego i nie jest wliczany do liczby członków uprawnionych do głosowania przy obliczaniu kworum.
+3. Członek zwyczajny nieaktywny zachowuje prawo do uczestnictwa w głosowaniach. Oddanie przez niego głosu podczas posiedzenia Walnego Zebrania Członków lub w trybie obiegowym (albo złożenie pisemnej lub elektronicznej deklaracji powrotu do aktywności) skutkuje automatycznym przywróceniem mu statusu członka zwyczajnego aktywnego i ponownym wliczaniem go zarówno do liczby obecnych lub głosujących, jak i do podstawy kworum, począwszy od tego głosowania.
+4. Od uchwały Zarządu w sprawie pozbawienia członkostwa w Stowarzyszeniu lub stwierdzenia uzyskania statusu członka zwyczajnego nieaktywnego przysługuje odwołanie do Walnego Zebrania Członków w terminie 14 dni od daty doręczenia stosownej uchwały. Odwołanie jest rozpatrywane na najbliższym Walnym Zebraniu Członków. Uchwała Walnego Zebrania jest ostateczna.
 
 ## Rozdział IV. Władze Stowarzyszenia
 
@@ -169,12 +170,12 @@ Władzami Stowarzyszenia są:
 
 ### § 20
 
-1. Uchwały wszystkich władz Stowarzyszenia zapadają w głosowaniu jawnym zwykłą większością głosów, przy obecności co najmniej połowy członków uprawnionych do głosowania w pierwszym terminie, w drugim terminie bez względu na liczbę obecnych członków, chyba że dalsze postanowienia statutu stanowią inaczej. Zwykła większość głosów oznacza, że liczba głosów "za" jest większa od liczby głosów "przeciw"; głosów wstrzymujących się nie uwzględnia się przy ustalaniu wyniku.
+1. Uchwały wszystkich władz Stowarzyszenia zapadają w głosowaniu jawnym zwykłą większością głosów, przy obecności co najmniej połowy członków uprawnionych do głosowania w pierwszym terminie. W drugim terminie, zwołanym nie wcześniej niż 14 dni po pierwszym terminie z ponownym powiadomieniem wszystkich uprawnionych członków, uchwały zapadają bez względu na liczbę obecnych członków, chyba że dalsze postanowienia statutu stanowią inaczej. Zwykła większość głosów oznacza, że liczba głosów "za" jest większa od liczby głosów "przeciw"; głosów wstrzymujących się nie uwzględnia się przy ustalaniu wyniku.
 2. Posiedzenia Walnego Zebrania Członków, Zarządu i Komisji Rewizyjnej mogą odbywać się przy wykorzystaniu środków komunikacji elektronicznej (w formie zdalnej lub hybrydowej), co obejmuje w szczególności:
    1. dwustronną komunikację w czasie rzeczywistym wszystkich osób uczestniczących w posiedzeniu;
    2. wykonywanie prawa głosu osobiście w toku posiedzenia.
 3. O przeprowadzeniu posiedzenia w sposób, o którym mowa w ust. 2, decyduje organ zwołujący dane posiedzenie, wskazując tę formę w zawiadomieniu o zebraniu wraz z dokładnym opisem sposobu uczestnictwa i wykonywania prawa głosu.
-4. Uchwały Walnego Zebrania Członków mogą być podejmowane również poza posiedzeniami (w trybie obiegowym), w drodze głosowania z wykorzystaniem środków komunikacji elektronicznej (np. za pośrednictwem poczty elektronicznej lub dedykowanych systemów do głosowania).
+4. Uchwały Walnego Zebrania Członków mogą być podejmowane również poza posiedzeniami (w trybie obiegowym), w drodze głosowania z wykorzystaniem środków komunikacji elektronicznej (np. za pośrednictwem poczty elektronicznej lub dedykowanych systemów do głosowania). Głosowanie w trybie obiegowym zarządza się z jednoczesnym powiadomieniem wszystkich członków uprawnionych do głosowania na oficjalny adres e-mail oraz na dedykowanym kanale komunikacyjnym Stowarzyszenia. Czas trwania głosowania obiegowego wynosi co najmniej 14 dni, chyba że dalsze postanowienia statutu stanowią inaczej.
 5. Głosowania w sprawach personalnych (wybory i odwołanie władz) oraz w innych sprawach wymagających tajności, przeprowadzane w trybie zdalnym lub obiegowym, wymagają zastosowania narzędzi teleinformatycznych zapewniających pełną anonimowość oddawanych głosów.
 6. Szczegółowy tryb przygotowania, zwoływania i prowadzenia posiedzeń oraz podejmowania uchwał przy wykorzystaniu środków komunikacji elektronicznej określa regulamin uchwalony przez Walne Zebranie Członków.
 
@@ -189,7 +190,7 @@ Kadencja wszystkich wybieralnych władz Stowarzyszenia trwa jeden rok.
 1. Najwyższą władzą Stowarzyszenia jest Walne Zebranie Członków.
 2. Walne Zebranie może być zwyczajne i nadzwyczajne.
 3. Zwyczajne Walne Zebranie Członków zwołuje Zarząd co najmniej raz w roku, w tym jako sprawozdawczo-wyborcze.
-4. O terminie, miejscu i proponowanym porządku obrad Walnego Zebrania Członków Zarząd zawiadamia członków co najmniej na 14 dni przed terminem zebrania. W przypadku braku wymaganego kworum w pierwszym terminie Walne Zebranie Członków odbywa się w drugim terminie tego samego dnia, 30 minut później, o ile oba terminy zostały wskazane w zawiadomieniu.
+4. O terminie, miejscu i proponowanym porządku obrad Walnego Zebrania Członków Zarząd zawiadamia członków co najmniej na 14 dni przed terminem zebrania. Jeśli na zebraniu nie ma wymaganego kworum, zwołuje się zebranie w drugim terminie nie wcześniej niż po upływie 14 dni i nie później niż w ciągu miesiąca od pierwszego terminu Walnego Zebrania Członków.
 5. Nadzwyczajne Walne Zebranie zwołuje Zarząd:
    1. z własnej inicjatywy;
    2. na żądanie członków Komisji Rewizyjnej;
@@ -277,12 +278,18 @@ Do kompetencji Komisji Rewizyjnej należy:
 
 ### § 30
 
-Uchwałę w sprawie zmiany statutu Stowarzyszenia podejmuje Walne Zebranie Członków większością 2/3 głosów, przy obecności co najmniej połowy członków uprawnionych do głosowania.
+1. Uchwałę w sprawie zmiany statutu Stowarzyszenia podejmuje Walne Zebranie Członków większością 2/3 głosów (przy czym głosy wstrzymujące się nie są wliczane do puli głosów ważnych, decydujących o większości):
+   1. na posiedzeniu (stacjonarnym, zdalnym lub hybrydowym) - przy obecności co najmniej połowy członków uprawnionych do głosowania w pierwszym terminie;
+   2. w trybie obiegowym, trwającym co najmniej 14 dni - przy udziale (oddaniu głosu) co najmniej połowy członków uprawnionych do głosowania.
+2. W przypadku braku wymaganego kworum w pierwszym terminie lub w pierwszym głosowaniu obiegowym zwołuje się drugi termin zebrania albo zarządza drugie głosowanie obiegowe (trwające co najmniej 14 dni), nie wcześniej niż po upływie 14 dni od zakończenia pierwszego terminu, z ponownym powiadomieniem wszystkich uprawnionych członków. W drugim terminie uchwała w sprawie zmiany statutu zapada większością 2/3 oddanych głosów, bez względu na liczbę osób biorących udział w głosowaniu.
 
 ### § 31
 
-1. Uchwałę o rozwiązaniu Stowarzyszenia podejmuje Walne Zebranie Członków większością 2/3 głosów, przy obecności co najmniej połowy członków uprawnionych do głosowania.
-2. Podejmując uchwałę o rozwiązaniu Stowarzyszenia, Walne Zebranie Członków wybiera likwidatora oraz określa przeznaczenie majątku Stowarzyszenia.
+1. Uchwałę o rozwiązaniu Stowarzyszenia podejmuje Walne Zebranie Członków większością 3/4 głosów (bez wliczania głosów wstrzymujących się):
+   1. na posiedzeniu zwołanym z co najmniej 30-dniowym wyprzedzeniem - przy obecności co najmniej połowy członków uprawnionych do głosowania;
+   2. w trybie obiegowym, trwającym co najmniej 30 dni - przy udziale co najmniej połowy członków uprawnionych do głosowania.
+2. W przypadku braku kworum określonego w ust. 1 można zwołać drugi termin zebrania albo zarządzić drugie głosowanie obiegowe, nie wcześniej niż po upływie 30 dni od zakończenia pierwszego terminu, z ponownym powiadomieniem wszystkich uprawnionych członków. W drugim terminie uchwała o rozwiązaniu Stowarzyszenia zapada większością 3/4 oddanych głosów, przy udziale co najmniej 1/3 członków uprawnionych do głosowania.
+3. Podejmując uchwałę o rozwiązaniu Stowarzyszenia, Walne Zebranie Członków wybiera likwidatora oraz określa przeznaczenie majątku Stowarzyszenia.
 
 ---
 
