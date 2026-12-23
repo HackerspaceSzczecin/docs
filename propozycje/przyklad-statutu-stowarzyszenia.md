@@ -54,23 +54,40 @@ Stowarzyszenie może być członkiem innych organizacji krajowych i międzynarod
 Celem Stowarzyszenia jest:
 
 1. tworzenie, utrzymywanie i rozwijanie otwartej przestrzeni warsztatowej, edukacyjnej i twórczej zapewniającej dostęp do wspólnej infrastruktury i narzędzi;
-2. upowszechnianie wiedzy, edukacja nieformalna w formule wymiany rówieśniczej (peer-to-peer) oraz rozwijanie kompetencji technicznych, cyfrowych, zawodowych i społecznych osób w każdym wieku, w tym dzieci, młodzieży i seniorów;
-3. wspieranie innowacyjności, wynalazczości, otwartego oprogramowania, otwartego sprzętu (Open Hardware), otwartej nauki oraz interdyscyplinarnych projektów naukowych, technicznych, artystycznych i kulturalnych;
-4. promowanie kultury naprawiania, ochrony środowiska, gospodarki o obiegu zamkniętym i odpowiedzialnej konsumpcji, w szczególności poprzez naprawianie i ponowne wykorzystywanie przedmiotów oraz urządzeń;
-5. budowanie bezpiecznej, inkluzywnej społeczności opartej na wzajemnym szacunku, oddolnej samoorganizacji i wolontariacie, przeciwdziałanie wykluczeniu społecznemu i cyfrowemu oraz wspieranie rewitalizacji społecznej;
-6. ochrona i popularyzacja dziedzictwa kulturowego, przemysłowego i technicznego oraz historii nauki, techniki i ruchów społecznych.
+2. upowszechnianie wiedzy i wspieranie edukacji, w szczególności poprzez:
+   1. edukację nieformalną, wymianę rówieśniczą (peer-to-peer) oraz wspieranie uczenia się przez całe życie;
+   2. rozwijanie kompetencji technicznych, cyfrowych, zawodowych i społecznych osób w każdym wieku, w tym dzieci, młodzieży, dorosłych i seniorów;
+   3. wspieranie rozwoju społeczeństwa informacyjnego oraz wyrównywanie szans w dostępie do edukacji, wiedzy i nowych technologii;
+3. wspieranie nauki, innowacyjności i kultury, w szczególności poprzez:
+   1. wspieranie innowacyjności, twórczości, wynalazczości oraz rozwoju badań naukowych i interdyscyplinarnych projektów;
+   2. promowanie otwartego oprogramowania, otwartego sprzętu (Open Hardware), otwartej nauki oraz swobodnej wymiany doświadczeń i umiejętności;
+   3. wspieranie działalności kulturalnej i artystycznej;
+4. promowanie ochrony środowiska i zrównoważonego rozwoju, w szczególności poprzez:
+   1. kulturę naprawiania, gospodarkę o obiegu zamkniętym oraz odpowiedzialną konsumpcję;
+   2. naprawianie, ponowne wykorzystywanie i przetwarzanie (recykling i upcykling) przedmiotów oraz urządzeń;
+5. integracja społeczności lokalnych i budowanie bezpiecznej, inkluzywnej społeczności, w szczególności poprzez:
+   1. wzajemny szacunek, oddolną samoorganizację, aktywność obywatelską, wolontariat oraz aktywne uczestnictwo w życiu społecznym;
+   2. przeciwdziałanie wykluczeniu społecznemu i cyfrowemu oraz wspieranie rewitalizacji społecznej;
+6. ochrona i popularyzacja dziedzictwa kulturowego, przemysłowego i technicznego oraz historii nauki, techniki, przemysłu i tradycji ruchów społecznych.
 
 ### § 9
 
 1. Stowarzyszenie realizuje swoje cele poprzez:
-   1. prowadzenie i wyposażanie wspólnych przestrzeni warsztatowych (w tym stanowisk do druku 3D, elektroniki oraz obróbki drewna i metalu), zapewnianie członkom całodobowego dostępu do narzędzi, urządzeń i materiałów oraz adaptację i modernizację użytkowanych lokali;
-   2. organizowanie i prowadzenie warsztatów, prelekcji, szkoleń, hackathonów, spotkań otwartych (Open Day), pokazów, wystaw i festiwali opartych na wzajemnej wymianie wiedzy bez formalnego podziału na wykładowców i uczniów;
-   3. organizowanie kawiarenek naprawczych (Repair Café) i warsztatów naprawczych oraz prowadzenie innych działań na rzecz ograniczania odpadów i zrównoważonego rozwoju;
-   4. inicjowanie, realizowanie i wspieranie projektów naukowych, badawczych, technicznych, informatycznych, inżynieryjnych, artystycznych, kulturalnych i społecznych, w tym tworzenie i udostępnianie otwartego oprogramowania, sprzętu i dokumentacji;
-   5. prowadzenie działań edukacyjnych, rozwojowych i integracyjnych skierowanych do dzieci, młodzieży, dorosłych i seniorów, w tym osób zagrożonych wykluczeniem społecznym lub cyfrowym;
-   6. prowadzenie działań na rzecz rewitalizacji społecznej oraz dokumentowania, rekonstrukcji, digitalizacji i popularyzacji dziedzictwa kulturowego, przemysłowego i technicznego;
+   1. prowadzenie, wyposażanie, adaptację, remont i modernizację wspólnych przestrzeni warsztatowych, edukacyjnych i twórczych oraz udostępnianie infrastruktury, narzędzi, urządzeń i materiałów, w szczególności w zakresie druku 3D, elektroniki, nowych technologii oraz prac warsztatowych;
+   2. prowadzenie działań edukacyjnych, kulturalnych i rozwojowych, w szczególności poprzez:
+      1. organizowanie i prowadzenie warsztatów, prelekcji, kursów, szkoleń, wykładów, seminariów, konferencji oraz innych form edukacji formalnej i pozaformalnej;
+      2. wymianę rówieśniczą (peer-to-peer), praktyczną naukę, mentoring, spotkania otwarte (Open Day), wymianę doświadczeń i współpracę międzypokoleniową;
+      3. organizowanie konkursów, hackathonów, pokazów, wystaw, festiwali oraz innych wydarzeń edukacyjnych, kulturalnych, integracyjnych i popularyzatorskich;
+   3. organizowanie kawiarenek naprawczych (Repair Café) i warsztatów naprawczych oraz prowadzenie innych działań na rzecz ochrony środowiska, ograniczania odpadów, ponownego wykorzystania i przetwarzania przedmiotów, odpowiedzialnej konsumpcji oraz zrównoważonego rozwoju;
+   4. inicjowanie, realizowanie i wspieranie projektów naukowych, badawczych, technicznych, informatycznych, inżynieryjnych, artystycznych, kulturalnych i społecznych, w tym tworzenie i udostępnianie otwartego oprogramowania, otwartego sprzętu i dokumentacji;
+   5. prowadzenie działań społecznych i integracyjnych, w szczególności poprzez:
+      1. działania edukacyjne, rozwojowe i integracyjne skierowane do dzieci, młodzieży, dorosłych i seniorów, w tym osób zagrożonych wykluczeniem społecznym lub cyfrowym;
+      2. integrację społeczności lokalnych, aktywizację mieszkańców, rozwój społeczeństwa obywatelskiego oraz wspieranie oddolnych inicjatyw społecznych;
+      3. inicjowanie i wspieranie wolontariatu oraz angażowanie społeczności w realizację projektów i przedsięwzięć służących dobru wspólnemu;
+   6. prowadzenie działań na rzecz rewitalizacji społecznej oraz ochrony, dokumentowania, rekonstrukcji, digitalizacji i popularyzacji dziedzictwa kulturowego, przemysłowego, technicznego i tradycji ruchów społecznych;
    7. prowadzenie działalności wydawniczej, publicystycznej, informacyjnej i popularyzatorskiej, w tym za pośrednictwem mediów elektronicznych;
-   8. współpracę i partnerstwa ze szkołami, uczelniami, instytucjami kultury, organizacjami pozarządowymi, samorządem, przedsiębiorstwami oraz innymi hackerspace'ami w Polsce i na świecie, a także pozyskiwanie środków ze źródeł krajowych i zagranicznych na realizację celów statutowych.
+   8. współpracę i partnerstwa ze szkołami, uczelniami, instytucjami naukowymi i kultury, organizacjami pozarządowymi, samorządem, administracją publiczną, przedsiębiorstwami oraz innymi hackerspace'ami w Polsce i na świecie, a także pozyskiwanie środków ze źródeł publicznych i prywatnych, krajowych i zagranicznych, na realizację celów statutowych;
+   9. organizowanie i wspieranie innych przedsięwzięć edukacyjnych, naukowych, technicznych, kulturalnych, ekologicznych i społecznych, zgodnych z celami statutowymi Stowarzyszenia.
 2. Działalność określona w ust. 1 jest wyłączną działalnością statutową Stowarzyszenia i może być prowadzona jako działalność nieodpłatna albo jako działalność odpłatna pożytku publicznego na zasadach określonych w ustawie z dnia 24 kwietnia 2003 r. o działalności pożytku publicznego i o wolontariacie.
 3. Szczegółowy zakres prowadzonej działalności nieodpłatnej i odpłatnej pożytku publicznego określa Zarząd w drodze uchwały.
 
@@ -171,9 +188,7 @@ Kadencja wszystkich wybieralnych władz Stowarzyszenia trwa jeden rok.
 
 1. Najwyższą władzą Stowarzyszenia jest Walne Zebranie Członków.
 2. Walne Zebranie może być zwyczajne i nadzwyczajne.
-3. Zwyczajne Walne Zebranie Członków zwołuje Zarząd dwa razy w roku:
-   1. jako sprawozdawcze;
-   2. jako sprawozdawczo-wyborcze.
+3. Zwyczajne Walne Zebranie Członków zwołuje Zarząd co najmniej raz w roku, w tym jako sprawozdawczo-wyborcze.
 4. O terminie, miejscu i proponowanym porządku obrad Walnego Zebrania Członków Zarząd zawiadamia członków co najmniej na 14 dni przed terminem zebrania. W przypadku braku wymaganego kworum w pierwszym terminie Walne Zebranie Członków odbywa się w drugim terminie tego samego dnia, 30 minut później, o ile oba terminy zostały wskazane w zawiadomieniu.
 5. Nadzwyczajne Walne Zebranie zwołuje Zarząd:
    1. z własnej inicjatywy;
@@ -222,7 +237,7 @@ Do kompetencji Zarządu należy:
 
 1. Komisja Rewizyjna powołana jest do sprawowania kontroli nad działalnością Stowarzyszenia.
 2. Komisja Rewizyjna składa się z 3 do 5 członków, w tym przewodniczącego wybieranego na pierwszym posiedzeniu Komisji Rewizyjnej.
-3. Członkowie Komisji Rewizyjnej nie mogą być jednocześnie członkami Zarządu.
+3. Członkowie Komisji Rewizyjnej nie mogą być członkami Zarządu ani pozostawać z nimi w związku małżeńskim, we wspólnym pożyciu, w stosunku pokrewieństwa, powinowactwa lub podległości służbowej, a także nie mogą być skazani prawomocnym wyrokiem za przestępstwo umyślne ścigane z oskarżenia publicznego lub przestępstwo skarbowe.
 4. Posiedzenia Komisji Rewizyjnej odbywają się w miarę potrzeb, nie rzadziej jednak niż raz w roku. Posiedzenia Komisji Rewizyjnej zwołuje przewodniczący.
 
 #### § 27
@@ -250,7 +265,6 @@ Do kompetencji Komisji Rewizyjnej należy:
 3. Decyzje w sprawie nabywania, zbywania i obciążania majątku Stowarzyszenia podejmuje Zarząd.
 4. Stowarzyszenie może prowadzić działalność gospodarczą na ogólnych zasadach, określonych w odrębnych przepisach, w rozmiarach służących realizacji celów statutowych.
 5. Dochód z działalności gospodarczej Stowarzyszenia służy wyłącznie realizacji celów statutowych i nie może być przeznaczony do podziału między jego członków.
-6. O podjęciu i zakończeniu prowadzenia działalności gospodarczej oraz o jej zakresie decyduje Zarząd w drodze uchwały.
 
 ### Sposób reprezentacji
 
