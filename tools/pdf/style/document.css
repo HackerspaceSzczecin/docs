@@ -1,5 +1,5 @@
 /*
- * Typography for the association's documents.
+ * Typography for the association's documents (Polish statutory & archival layout).
  *
  * This file is the single place where the printed look is defined. The
  * renderer injects --font-body / --font-size from config.yaml, so switching
@@ -9,30 +9,57 @@
 :root {
   --font-body: "Caladea", "Liberation Serif", Georgia, serif;
   --font-size: 11pt;
-  --leading: 1.5;
+  --leading: 1.45;
   --ink: #000;
   --ink-soft: #444;
   --rule: #999;
+  --rule-light: #ccc;
 }
 
+/* Polish ZTP (Zasady techniki prawodawczej) list counters:
+   ustęp = 1. (decimal), punkt = 1), litera = a), tiret = – */
+@counter-style ztp-point {
+  system: extends decimal;
+  suffix: ") ";
+}
+
+@counter-style ztp-letter {
+  system: extends lower-alpha;
+  suffix: ") ";
+}
+
+@counter-style ztp-tiret {
+  system: cyclic;
+  symbols: "\2013";
+  suffix: " ";
+}
+
+/* A4 with a 2.5 cm left binding margin suitable for KRS / archival filing. */
 @page {
   size: A4;
-  margin: 2.2cm 2.2cm 2cm 2.2cm;
+  margin: 2.5cm 2.2cm 2.2cm 2.5cm;
+
+  /* Running header repeats the document title from page two onwards, so a
+     loose printout can always be traced back to its source document. */
+  @top-center {
+    content: string(doctitle);
+    width: 100%;
+    font-family: var(--font-body);
+    font-size: 8.5pt;
+    color: var(--ink-soft);
+    vertical-align: bottom;
+    padding-bottom: 0.25cm;
+    margin-bottom: 0.45cm;
+    border-bottom: 0.4pt solid var(--rule-light);
+  }
 
   @bottom-center {
     content: "Strona " counter(page) " z " counter(pages);
     font-family: var(--font-body);
     font-size: 9pt;
     color: var(--ink-soft);
-  }
-
-  /* Running header repeats the document title from page two onwards, so a
-     loose printout can always be traced back to its source document. */
-  @top-center {
-    content: string(doctitle);
-    font-family: var(--font-body);
-    font-size: 8.5pt;
-    color: var(--ink-soft);
+    vertical-align: top;
+    padding-top: 0.3cm;
   }
 }
 
@@ -40,6 +67,7 @@
 @page :first {
   @top-center {
     content: none;
+    border-bottom: none;
   }
 }
 
@@ -49,6 +77,8 @@ html {
   line-height: var(--leading);
   color: var(--ink);
   hyphens: auto;
+  hyphenate-limit-chars: 6 3 3;
+  hyphenate-limit-lines: 2;
 }
 
 body {
@@ -60,22 +90,24 @@ body {
 
 h1 {
   string-set: doctitle content();
-  font-size: 1.45rem;
+  font-size: 1.38rem;
   line-height: 1.3;
   text-align: center;
-  margin: 0 0 1.6rem 0;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin: 0 0 1.4rem 0;
   hyphens: none;
 }
 
 h2 {
   font-size: 1.15rem;
-  margin: 1.6rem 0 .6rem 0;
+  margin: 1.6rem 0 0.6rem 0;
   hyphens: none;
 }
 
 h3 {
   font-size: 1rem;
-  margin: 1.2rem 0 .4rem 0;
+  margin: 1.2rem 0 0.4rem 0;
   hyphens: none;
 }
 
@@ -83,7 +115,7 @@ h4,
 h5,
 h6 {
   font-size: 1rem;
-  margin: 1rem 0 .3rem 0;
+  margin: 1rem 0 0.3rem 0;
   hyphens: none;
 }
 
@@ -98,17 +130,115 @@ h6 {
   break-inside: avoid;
 }
 
+/* Polish statutory chapter heading: centred, two lines (Rozdział I / Title). */
+h2.chapter {
+  text-align: center;
+  margin: 1.8rem 0 0.85rem 0;
+  line-height: 1.35;
+  bookmark-label: attr(data-bookmark);
+  hyphens: none;
+}
+
+h2.chapter .chapter-number {
+  display: block;
+  font-size: 0.96rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+}
+
+h2.chapter .chapter-title {
+  display: block;
+  font-size: 1.12rem;
+  font-weight: 700;
+  margin-top: 0.1rem;
+}
+
+/* Resolution heading ("Uchwała nr N") centred above its bold preamble. */
+h2.resolution {
+  text-align: center;
+  margin: 1.6rem 0 0.5rem 0;
+  hyphens: none;
+}
+
+/* Subchapter / organ title inside a chapter (e.g. Walne Zebranie, Zarząd). */
+h3.subchapter {
+  text-align: center;
+  font-size: 1.04rem;
+  font-weight: 700;
+  margin: 1.45rem 0 0.55rem 0;
+  hyphens: none;
+}
+
+/* Centred section marker (§ 1, § 2, ...) above its provisions. */
+.section-num {
+  text-align: center;
+  font-size: 1.02rem;
+  font-weight: 700;
+  margin: 1.15rem 0 0.4rem 0;
+  hyphens: none;
+}
+
+.section-titled {
+  text-align: center;
+  font-size: 1.05rem;
+  font-weight: 700;
+  margin: 1.35rem 0 0.5rem 0;
+  hyphens: none;
+}
+
+h2.chapter + .section-num,
+h3.subchapter + .section-num {
+  margin-top: 0.65rem;
+}
+
+/* ---------- document subtitle & metadata ---------- */
+
+p.doc-subtitle {
+  text-align: center;
+  font-size: 0.98rem;
+  color: var(--ink-soft);
+  margin: -0.9rem 0 1.6rem 0;
+  break-after: avoid;
+  hyphens: none;
+}
+
+p.doc-subtitle > strong {
+  font-weight: 400;
+  font-style: italic;
+}
+
+p.doc-meta {
+  font-size: 0.94rem;
+  color: var(--ink-soft);
+  margin: -0.6rem 0 0.25rem 0;
+  text-align: left;
+  break-after: avoid;
+}
+
+ul.doc-meta-list {
+  font-size: 0.94rem;
+  color: var(--ink-soft);
+  margin: 0 0 1.4rem 0;
+  text-align: left;
+}
+
 /* ---------- body copy ---------- */
 
 p {
-  margin: 0 0 .6rem 0;
+  margin: 0 0 0.55rem 0;
   orphans: 2;
   widows: 2;
 }
 
+/* Keep lead-in sentence ending in a colon glued to its enumeration. */
+p.list-intro {
+  margin-bottom: 0.3rem;
+  break-after: avoid;
+}
+
 /* Resolution preamble: the bold block right under "Uchwała nr N".
    Centred, kept on one page, and never separated from its heading. */
-h2 + p > strong:only-child {
+h2:not(.chapter) + p > strong:only-child {
   display: block;
   text-align: center;
   break-inside: avoid;
@@ -118,40 +248,98 @@ h2 + p > strong:only-child {
 
 ol,
 ul {
-  margin: 0 0 .6rem 0;
-  padding-left: 1.9rem;
+  margin: 0 0 0.6rem 0;
+  padding-left: 1.75rem;
+}
+
+ul {
+  list-style-type: ztp-tiret;
+  padding-left: 1.45rem;
 }
 
 li {
-  margin: .2rem 0;
-  padding-left: .25rem; /* breathing room between marker and text */
+  margin: 0.22rem 0;
+  padding-left: 0.25rem;
+  orphans: 2;
+  widows: 2;
+}
+
+/* Leaf items stay intact across page breaks; items that wrap long nested
+   enumerations (e.g. 15-point lists) break cleanly between sub-items. */
+li:not(.has-nested) {
   break-inside: avoid;
+}
+
+li.has-nested {
+  break-inside: auto;
 }
 
 li::marker {
   color: var(--ink);
 }
 
-/* Nested enumerations (§ 2 ust. 1 pkt 1) use lower-case letters so the two
-   levels stay distinguishable when a document is read aloud at a meeting. */
-ol ol {
-  list-style-type: lower-alpha;
-  margin-top: .2rem;
+/* Generic nested enumerations outside legal sections. */
+ol:not(.legal-clauses):not(.legal-points):not(.legal-letters) ol {
+  list-style-type: ztp-letter;
+  margin-top: 0.2rem;
 }
 
-ol ol ol {
-  list-style-type: lower-roman;
+/* Polish ZTP statutory hierarchy: ustępy (1.) -> punkty (1)) -> litery (a)) -> tiret (–). */
+ol.legal-clauses {
+  list-style-type: decimal;
+  padding-left: 1.55rem;
 }
 
-/* ---------- signatures ---------- */
+ol.legal-clauses > li {
+  margin: 0.35rem 0;
+}
+
+ol.legal-points {
+  list-style-type: ztp-point;
+  padding-left: 1.85rem;
+  margin-top: 0.25rem;
+  margin-bottom: 0.45rem;
+}
+
+ol.legal-letters {
+  list-style-type: ztp-letter;
+  padding-left: 1.65rem;
+  margin-top: 0.2rem;
+  margin-bottom: 0.35rem;
+}
+
+ul.legal-tiret {
+  list-style-type: ztp-tiret;
+  padding-left: 1.4rem;
+  margin-top: 0.2rem;
+  margin-bottom: 0.35rem;
+}
+
+/* ---------- closing & signatures ---------- */
+
+.closing-block {
+  margin-top: 1.8rem;
+  padding-top: 1rem;
+  border-top: 0.5pt solid var(--rule);
+  break-inside: avoid;
+}
+
+.closing-block p {
+  text-align: left;
+}
 
 /* A row of dots is a signature line: it must never open a page on its own,
-   detached from the name above it. */
+   detached from the name or clause above it. */
 p.signature-line {
   break-before: avoid;
-  margin: .2rem 0 1.4rem 0;
+  margin: 1.4rem 0 1.2rem 0;
   text-align: left;
+  color: var(--ink-soft);
   hyphens: none;
+}
+
+.closing-block p.signature-line {
+  margin: 2rem 0 0.4rem 0;
 }
 
 /* ---------- tables ---------- */
@@ -159,14 +347,14 @@ p.signature-line {
 table {
   width: 100%;
   border-collapse: collapse;
-  margin: .8rem 0;
-  font-size: .95rem;
+  margin: 0.8rem 0;
+  font-size: 0.95rem;
 }
 
 th,
 td {
   border: 1px solid var(--rule);
-  padding: .35rem .5rem;
+  padding: 0.35rem 0.5rem;
   text-align: left;
   vertical-align: top;
 }
@@ -178,20 +366,20 @@ th {
 /* ---------- misc ---------- */
 
 blockquote {
-  margin: .8rem 0 .8rem 1.5rem;
-  padding-left: .8rem;
+  margin: 0.8rem 0 0.8rem 1.5rem;
+  padding-left: 0.8rem;
   border-left: 2px solid var(--rule);
   color: var(--ink-soft);
 }
 
 code {
   font-family: "DejaVu Sans Mono", monospace;
-  font-size: .9em;
+  font-size: 0.9em;
 }
 
 hr {
   border: none;
-  border-top: 1px solid var(--rule);
+  border-top: 0.5pt solid var(--rule);
   margin: 1.4rem 0;
 }
 
