@@ -1,5 +1,7 @@
 # Generated documents - the Markdown sources are the originals.
 /out/
+*.docx
 
 # Tool caches.
 /.ruff_cache/
+__pycache__/

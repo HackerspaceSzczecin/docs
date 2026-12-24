@@ -1,0 +1,33 @@
+#!/usr/bin/env bash
+#
+# Render the association's Markdown or WordCraft (.docx) documents using
+# wordcraft-cli.
+#
+#   bin/make-wordcraft propozycje/przyklad-statutu-stowarzyszenia.md
+#   bin/make-wordcraft --docx-out propozycje/przyklad-statutu-stowarzyszenia.docx \
+#     propozycje/przyklad-statutu-stowarzyszenia.md
+#   bin/make-wordcraft propozycje/przyklad-statutu-stowarzyszenia.docx
+#
+# All flags are forwarded to tools/wordcraft/render.py.
+
+set -euo pipefail
+
+REPO_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+
+if ! command -v wordcraft-cli >/dev/null 2>&1; then
+  echo "Brak 'wordcraft-cli' w PATH." >&2
+  exit 1
+fi
+
+export WORDCRAFT_REGION="${WORDCRAFT_REGION:-pl-PL}"
+export PYTHONDONTWRITEBYTECODE=1
+
+if python3 -c "import yaml, markdown_it" >/dev/null 2>&1; then
+  exec python3 "$REPO_ROOT/tools/wordcraft/render.py" "$@"
+elif command -v uv >/dev/null 2>&1; then
+  exec uv run --quiet --with markdown-it-py==4.2.0 --with PyYAML==6.0.3 \
+    python3 "$REPO_ROOT/tools/wordcraft/render.py" "$@"
+else
+  echo "Brak modułów Pythona 'yaml' i 'markdown_it' (zainstaluj je lub użyj 'uv')." >&2
+  exit 1
+fi

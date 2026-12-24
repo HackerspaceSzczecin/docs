@@ -27,7 +27,6 @@ from pathlib import Path
 
 import yaml
 from markdown_it import MarkdownIt
-from weasyprint import HTML
 
 STYLE_DIR = Path(__file__).parent / "style"
 DEFAULT_CONFIG = Path(__file__).parent / "config.yaml"
@@ -590,6 +589,8 @@ def render_one(source: Path, out_dir: Path, config: dict, args) -> Path:
     variant = None if args.no_pdfa else config.get("pdf", {}).get("variant", "pdf/a-3b")
 
     # base_url lets relative image paths in the Markdown resolve.
+    from weasyprint import HTML
+
     HTML(string=document_html, base_url=str(source.parent)).write_pdf(
         pdf_path,
         pdf_variant=variant,
