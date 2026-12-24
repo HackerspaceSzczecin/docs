@@ -281,14 +281,14 @@ Do kompetencji Komisji Rewizyjnej należy:
 1. Uchwałę w sprawie zmiany statutu Stowarzyszenia podejmuje Walne Zebranie Członków większością 2/3 głosów (przy czym głosy wstrzymujące się nie są wliczane do puli głosów ważnych, decydujących o większości):
    1. na posiedzeniu (stacjonarnym, zdalnym lub hybrydowym) - przy obecności co najmniej połowy członków uprawnionych do głosowania w pierwszym terminie;
    2. w trybie obiegowym, trwającym co najmniej 14 dni - przy udziale (oddaniu głosu) co najmniej połowy członków uprawnionych do głosowania.
-2. W przypadku braku wymaganego kworum w pierwszym terminie lub w pierwszym głosowaniu obiegowym zwołuje się drugi termin zebrania albo zarządza drugie głosowanie obiegowe (trwające co najmniej 14 dni), nie wcześniej niż po upływie 14 dni od zakończenia pierwszego terminu, z ponownym powiadomieniem wszystkich uprawnionych członków. W drugim terminie uchwała w sprawie zmiany statutu zapada większością 2/3 oddanych głosów, bez względu na liczbę osób biorących udział w głosowaniu.
+2. W przypadku braku wymaganego kworum w pierwszym terminie lub w pierwszym głosowaniu obiegowym zwołuje się drugi termin zebrania albo zarządza drugie głosowanie obiegowe (trwające co najmniej 14 dni), nie wcześniej niż po upływie 14 dni od zakończenia pierwszego terminu, z ponownym powiadomieniem wszystkich uprawnionych członków. W drugim terminie uchwała w sprawie zmiany statutu zapada większością 2/3 oddanych głosów, przy obecności lub udziale co najmniej połowy członków uprawnionych do głosowania.
 
 ### § 31
 
-1. Uchwałę o rozwiązaniu Stowarzyszenia podejmuje Walne Zebranie Członków większością 3/4 głosów (bez wliczania głosów wstrzymujących się):
+1. Uchwałę o rozwiązaniu Stowarzyszenia podejmuje Walne Zebranie Członków większością 2/3 głosów (bez wliczania głosów wstrzymujących się):
    1. na posiedzeniu zwołanym z co najmniej 30-dniowym wyprzedzeniem - przy obecności co najmniej połowy członków uprawnionych do głosowania;
    2. w trybie obiegowym, trwającym co najmniej 30 dni - przy udziale co najmniej połowy członków uprawnionych do głosowania.
-2. W przypadku braku kworum określonego w ust. 1 można zwołać drugi termin zebrania albo zarządzić drugie głosowanie obiegowe, nie wcześniej niż po upływie 30 dni od zakończenia pierwszego terminu, z ponownym powiadomieniem wszystkich uprawnionych członków. W drugim terminie uchwała o rozwiązaniu Stowarzyszenia zapada większością 3/4 oddanych głosów, przy udziale co najmniej 1/3 członków uprawnionych do głosowania.
+2. W przypadku braku kworum określonego w ust. 1 można zwołać drugi termin zebrania albo zarządzić drugie głosowanie obiegowe, nie wcześniej niż po upływie 30 dni od zakończenia pierwszego terminu, z ponownym powiadomieniem wszystkich uprawnionych członków. W drugim terminie uchwała o rozwiązaniu Stowarzyszenia zapada większością 2/3 oddanych głosów, przy obecności lub udziale co najmniej połowy członków uprawnionych do głosowania.
 3. Podejmując uchwałę o rozwiązaniu Stowarzyszenia, Walne Zebranie Członków wybiera likwidatora oraz określa przeznaczenie majątku Stowarzyszenia.
 
 ---
