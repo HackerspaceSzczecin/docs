@@ -1,0 +1,17 @@
+#!/usr/bin/env bash
+#
+# Generate the minutes of a meeting that admits new members, from a TOML spec.
+#
+#   bin/make-simple-protocol uchwalone/2026-11-03/protokol.toml          # -> uchwalone/2026-11-03/README.md
+#   bin/make-simple-protocol uchwalone/2026-11-03/protokol.toml --index  # also update uchwalone/README.md
+#   bin/make-simple-protocol spec.toml -o -                              # print to stdout
+#   bin/make-simple-protocol spec.toml --force                           # overwrite an existing protocol
+#
+# Spec format: tools/simple-protocol/example.toml. Needs Python 3.11+ (tomllib).
+
+set -euo pipefail
+
+REPO_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+export PYTHONDONTWRITEBYTECODE=1
+
+exec python3 "$REPO_ROOT/tools/simple-protocol/generate.py" "$@"
