@@ -1,5 +1,8 @@
 """Generate the minutes of a meeting that admits new members, from a TOML spec.
 
+Be aware that this script is not ready for non-binary forms for roles,
+if need arises please commit an expansion of the language logic.
+
 One spec describes one meeting (one date): who attended, who chaired, and one
 or more candidates, each admitted by their own resolution. The output follows
 the layout of ``uchwalone/2026-10-12/README.md`` and is meant as a starting
