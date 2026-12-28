@@ -1,6 +1,7 @@
 # Teksty uchwalone
 
-W tym katalogu znajdują się uchwalone teksty prawne Stowarzyszenia. Katalog `ujednolicone/` zawiera 
+W tym katalogu znajdują się uchwalone teksty prawne Stowarzyszenia.
+Katalog `jednolite/` zawiera dodatkowo wersje tekstów z naniesionymi poprawkami.
 
 Znajdziesz tu między innymi:
 
@@ -12,3 +13,11 @@ Znajdziesz tu między innymi:
     4. Uchwała nr 4/26 ws. wyboru Przedstawiciela Stowarzyszenia do spraw urzędowych
 3. [Protokół zebrania z dn. 25 sierpnia 2026 r.](2026-08-25/README.md)
     1. Uchwała nr 5/26 ws. wyboru Przedstawiciela Stowarzyszenia ds. podpisania umowy dot. przestrzeni z Centrum Solidarności Stocznia
+4. [Protokół zebrania z dn. 12 października 2026 r.](2026-10-12/README.md)
+    1. Uchwała nr 6/26 ws. przyjęcia @msz2279 w poczet członków
+    2. Uchwała nr 7/26 ws. przyjęcia @damian5191 w poczet członków
+    3. Uchwała nr 8/26 ws. wprowadzenia i ustalenia wysokości składek członkowskich
+    4. Uchwała nr 9/26 ws. utworzenia rachunku bankowego
+    5. Uchwała nr 10/26 ws. wyboru Uproszczonej Ewidencji Przychodów i Kosztów na rok podatkowy 2026
+5. [Protokół zebrania z dn. 21 października 2026 r.](2026-10-21/README.md)
+    1. Uchwała nr 11/26 ws. przyjęcia @noemitextura w poczet członków
