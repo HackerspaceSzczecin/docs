@@ -24,3 +24,5 @@ Znajdziesz tu między innymi:
 6. [Protokół zebrania z dn. 10 listopada 2026 r.](2026-11-10/README.md)
     1. Uchwała nr 12/26 ws. przyjęcia @lukaszfix w poczet członków
     2. Uchwała nr 13/26 ws. przyjęcia @nightseeing w poczet członków
+7. [Protokół zebrania z dn. 24 listopada 2026 r.](2026-11-24/README.md)
+    1. Uchwała nr 14/26 ws. przyjęcia @sweetashny w poczet członków
