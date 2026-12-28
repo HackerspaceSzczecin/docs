@@ -295,7 +295,7 @@ class RepositoryTest(unittest.TestCase):
             text,
         )
         self.assertIn(
-            "    1. Uchwała nr 7/26 ws. przyjęcia @kandydat02 w poczet członków",
+            "    2. Uchwała nr 7/26 ws. przyjęcia @kandydat02 w poczet członków",
             text,
         )
         self.assertIn("już istnieje", again)

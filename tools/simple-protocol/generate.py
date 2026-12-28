@@ -469,9 +469,9 @@ def images_in(folder: Path) -> list[str]:
 def index_entry(m: Meeting, number: int, link: str) -> str:
     yy = m.date.year % 100
     lines = [f"{number}. [Protokół zebrania z dn. {polish_date(m.date)}]({link})"]
-    for c in m.candidates:
+    for i, c in enumerate(m.candidates, start=1):
         lines.append(
-            f"    1. Uchwała nr {c.resolution}/{yy:02d} ws. przyjęcia @{c.handle} "
+            f"    {i}. Uchwała nr {c.resolution}/{yy:02d} ws. przyjęcia @{c.handle} "
             "w poczet członków"
         )
     return "\n".join(lines) + "\n"
