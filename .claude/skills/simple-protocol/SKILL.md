@@ -67,6 +67,11 @@ longer exists.
    attachments automatically). **Copy** `tools/simple-protocol/example.toml` to
    `uchwalone/<date>/protokol.toml`, delete the absentees and fill in every
    blank (`""`, `resolution = 0`); the tool refuses to render until you do.
+   Then **remove the template's comments** and commented-out keys from the
+   copy: the explanations live once, in `example.toml`. Keep only comments
+   that record something about this meeting, such as how the poll's options
+   map onto the votes:
+   `# Poll "<question>": Tak 8, Nie 0, Poczekajmy 0 (counted as abstain).`
    Top-level keys (`attachments`, `voting`, ...) must come before the first
    `[table]`; in TOML anything after a table header belongs to that table.
 5. **Render**: `bin/make-simple-protocol uchwalone/<date>/protokol.toml --index`.
