@@ -1,0 +1,35 @@
+date = 2026-11-10
+place = "w formie zdalnej za pośrednictwem komunikatora Discord"
+voting = "za pomocą ankiety w komunikatorze Discord"
+
+attendees = [
+    "wilku103",
+    "kubek344",
+    "topaweu",
+    "kriskir2000",
+    "rrakso",
+    "gu_tek",
+    "noemitextura",
+    "milenathewarrior",
+    "baniakac",
+    "urbanski_",
+]
+
+[chair]
+handle = "urbanski_"
+name = "Patryk Urba"
+title = "Przewodniczący"
+
+[[candidate]]
+handle = "lukaszfix"
+admitted = "przyjęty"
+resolution = 12
+# Poll "Czy dołącza do naszego grona?": Tak 8, Nie 0, Chce poczekać 1 (counted as abstain).
+votes = { for = 8, against = 0, abstain = 1 }
+
+[[candidate]]
+handle = "nightseeing"
+admitted = "przyjęta"
+resolution = 13
+# Poll "Czy dołącza?": Tak 8, Nie 0, Poczekajmy 0 (counted as abstain).
+votes = { for = 8, against = 0, abstain = 0 }

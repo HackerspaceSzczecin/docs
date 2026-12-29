@@ -21,3 +21,6 @@ Znajdziesz tu między innymi:
     5. Uchwała nr 10/26 ws. wyboru Uproszczonej Ewidencji Przychodów i Kosztów na rok podatkowy 2026
 5. [Protokół zebrania z dn. 21 października 2026 r.](2026-10-21/README.md)
     1. Uchwała nr 11/26 ws. przyjęcia @noemitextura w poczet członków
+6. [Protokół zebrania z dn. 10 listopada 2026 r.](2026-11-10/README.md)
+    1. Uchwała nr 12/26 ws. przyjęcia @lukaszfix w poczet członków
+    2. Uchwała nr 13/26 ws. przyjęcia @nightseeing w poczet członków
