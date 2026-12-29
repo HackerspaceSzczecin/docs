@@ -1,0 +1,29 @@
+date = 2026-12-04
+place = "w formie zdalnej za pośrednictwem komunikatora Discord"
+voting = "za pomocą ankiety w komunikatorze Discord"
+
+attendees = [
+    "home.arpa",
+    "nightseeing",
+    "kubek344",
+    "sweetashny",
+    ".kretu",
+    "milenathewarrior",
+    "topaweu",
+    "kriskir2000",
+    "rrakso",
+    "noemitextura",
+    "urbanski_",
+]
+
+[chair]
+handle = "urbanski_"
+name = "Patryk Urba"
+title = "Przewodniczący"
+
+[[candidate]]
+handle = "123sebek321"
+admitted = "przyjęty"
+resolution = 17
+# Poll "Dołącza?": Tak 11, Nie 0, Poczekajmy 0 (counted as abstain).
+votes = { for = 11, against = 0, abstain = 0 }

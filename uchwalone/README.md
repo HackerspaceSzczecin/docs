@@ -26,3 +26,9 @@ Znajdziesz tu między innymi:
     2. Uchwała nr 13/26 ws. przyjęcia @nightseeing w poczet członków
 7. [Protokół zebrania z dn. 24 listopada 2026 r.](2026-11-24/README.md)
     1. Uchwała nr 14/26 ws. przyjęcia @sweetashny w poczet członków
+8. [Protokół zebrania z dn. 25 listopada 2026 r.](2026-11-25/README.md)
+    1. Uchwała nr 15/26 ws. przyjęcia @home.arpa w poczet członków
+9. [Protokół zebrania z dn. 1 grudnia 2026 r.](2026-12-01/README.md)
+    1. Uchwała nr 16/26 ws. przyjęcia @iggywaitwhat w poczet członków
+10. [Protokół zebrania z dn. 4 grudnia 2026 r.](2026-12-04/README.md)
+    1. Uchwała nr 17/26 ws. przyjęcia @123sebek321 w poczet członków
