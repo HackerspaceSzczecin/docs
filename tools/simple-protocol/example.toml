@@ -1,0 +1,90 @@
+# Template for an admission protocol. Copy it and fill in the blanks:
+#
+#   mkdir -p uchwalone/<date>
+#   cp tools/simple-protocol/example.toml uchwalone/<date>/protokol.toml
+#   bin/make-simple-protocol uchwalone/<date>/protokol.toml --index
+#
+# The tool refuses to render until every blank ("" and resolution = 0) is
+# filled in.
+#
+# One spec = one meeting = one date. A Discord poll counts as a meeting of its
+# own. Keep the spec next to the protocol (uchwalone/<date>/protokol.toml)
+# unless there is a reason not to.
+#
+# People are identified by Discord handle (username, e.g. "noobmaster69"), never
+# by display name ("Aaron"): only the handle is unique, and it changes far
+# less often than the display name. It can still change: when a member renames
+# their account, update the handle in the list below. The Reactions dialog
+# shows the handle in grey under the name.
+
+date = 2026-10-12           # TOML date, no quotes: the meeting, or the day the poll closed
+# time = "18:00"            # optional
+
+# Follows "W dniu 12 października 2026 r. o godz. 18:00 …" and precedes
+# "… odbyło się zebranie". For Discord e.g.:
+#   place = "w formie zdalnej za pośrednictwem komunikatora Discord"
+place = "przy ulicy Ofiar Grudnia 1970 r. 19 w Szczecinie"
+
+# Optional. Becomes "Głosowanie przeprowadzono <voting>." under each
+# resolution, e.g. "za pomocą ankiety w komunikatorze Discord".
+# voting = "przez podniesienie ręki"
+
+# Everyone present, by handle. "@" is optional. Abstaining counts as voting;
+# if for + against + abstain is lower than this list, the protocol says how
+# many attendees did not take part in the vote.
+#
+# This is the list of all current members: delete whoever was absent. After
+# admitting someone, add their handle here, so the next protocol starts
+# from an up-to-date list.
+attendees = [
+    "123sebek321",
+    "damian5191",
+    "iggywaitwhat",
+    "baniakac",
+    "home.arpa",
+    "sweetashny",
+    "noemitextura",
+    "strzegol",
+    "wilku103",
+    "lukaszfix",
+    "gosia_82905",
+    "milenathewarrior",
+    "topaweu",
+    ".kretu",
+    "gu_tek",
+    "nightseeing",
+    "rrakso",
+    "kubek344",
+    "kriskir2000",
+    "urbanski_",
+    "pawelabrams",
+]
+
+# Images in uchwalone/<date>/ are listed as attachments automatically.
+# Anything else goes here.
+#
+# Caveat: top-level keys must come before the first [table]. In TOML, keys
+# written after a table header belong to that table.
+# attachments = [
+#   'Podpisy obecnych na zebraniu Stowarzyszenia Zwykłego "Hackerspace Szczecin" w dniu 12 października 2026 r.',
+# ]
+
+[chair]                     # also takes the minutes, unless [secretary] is given
+handle = ""
+name = ""                   # printed under the signature line
+title = "Przewodniczący"    # or "Przewodnicząca"; verbs follow
+role = "przedstawiciel Stowarzyszenia do spraw urzędowych"   # optional
+
+# [secretary]               # optional, if someone else takes the minutes
+# handle = ""
+# name = ""
+# title = "Protokolant"     # or "Protokolantka"
+
+# One table per candidate admitted at this meeting, each with its own
+# resolution. Copy the table for each further candidate. Numbers are
+# explicit: the tool refuses one already used in uchwalone/<year>-*/README.md.
+[[candidate]]
+handle = ""
+admitted = "przyjęty"       # or "przyjęta"
+resolution = 0              # nr uchwały
+votes = { for = 21, against = 0, abstain = 0 }
